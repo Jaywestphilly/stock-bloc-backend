@@ -522,35 +522,35 @@
     },
     {
       "symbol": "BTC-USD",
-      "price": 49344.32,
-      "change": 2297.48,
-      "percent_change": 4.88,
+      "price": 48937.22,
+      "change": 2530.89,
+      "percent_change": 5.45,
       "sector": "Digital Reserve Asset",
       "analysis_summary": "Digital Gold: Anchor digital store-of-value asset and compute network layer.",
       "sparkline": [
-        47046.84,
         46406.33,
         44984.32,
         47983.52,
         46998.79,
-        49344.32
+        49187.5,
+        48937.22
       ],
       "pinned": false
     },
     {
       "symbol": "ETH-USD",
-      "price": 1563.91,
-      "change": 0.55,
-      "percent_change": 0.04,
+      "price": 1556.71,
+      "change": 16.55,
+      "percent_change": 1.07,
       "sector": "Smart Contract Platform",
       "analysis_summary": "Decentralized Settlement: Primary smart contract layer for tokenized real-world assets.",
       "sparkline": [
-        1563.36,
         1540.16,
         1485.67,
         1545.01,
         1524.11,
-        1563.91
+        1560.0,
+        1556.71
       ],
       "pinned": false
     }
