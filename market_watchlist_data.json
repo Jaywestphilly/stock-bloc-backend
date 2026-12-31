@@ -3,397 +3,397 @@
   "watchlist": [
     {
       "symbol": "SPCX",
-      "price": 154.5,
-      "change": 2.09,
-      "percent_change": 1.37,
+      "price": 151.0,
+      "change": -3.0,
+      "percent_change": -1.95,
       "sector": "Frontier Space & AI",
       "analysis_summary": "Top Conviction: Liquid exposure vehicle to SpaceX orbital launches, Starlink expansion, and pre-IPO AI compute giants.",
       "sparkline": [
-        154.0,
         151.77,
         150.35,
         154.91,
         155.15,
         154.47,
-        154.5
+        154.5,
+        151.0
       ],
       "pinned": true
     },
     {
       "symbol": "NVDA",
-      "price": 140.11,
-      "change": 2.34,
-      "percent_change": 1.7,
+      "price": 136.67,
+      "change": -4.55,
+      "percent_change": -3.22,
       "sector": "AI Semiconductors",
       "analysis_summary": "Core Infrastructure: Primary GPU compute provider powering frontier LLM training and hyperscaler data center buildouts.",
       "sparkline": [
-        141.22,
         141.44,
         134.93,
         140.81,
         141.83,
         141.85,
-        140.11
+        140.11,
+        136.67
       ],
       "pinned": false
     },
     {
       "symbol": "AAPL",
-      "price": 343.4,
-      "change": 14.67,
-      "percent_change": 4.46,
+      "price": 339.98,
+      "change": 2.22,
+      "percent_change": 0.66,
       "sector": "Edge AI & Consumer Hardware",
       "analysis_summary": "Edge AI Thesis: Apple Intelligence integration driving multi-year hardware refresh cycle across global device ecosystem.",
       "sparkline": [
-        337.76,
         342.01,
         341.54,
         342.43,
         345.67,
         343.76,
-        343.4
+        343.4,
+        339.98
       ],
       "pinned": false
     },
     {
       "symbol": "MSFT",
-      "price": 461.84,
-      "change": 22.64,
-      "percent_change": 5.15,
+      "price": 462.17,
+      "change": 10.02,
+      "percent_change": 2.22,
       "sector": "Cloud & Enterprise AI",
       "analysis_summary": "Azure Growth Engine: Hyperscaler leader scaling enterprise Copilot deployment and OpenAI infrastructure capacity.",
       "sparkline": [
-        452.15,
         458.76,
         458.91,
         460.21,
         466.63,
         463.73,
-        461.84
+        461.84,
+        462.17
       ],
       "pinned": false
     },
     {
       "symbol": "GOOGL",
-      "price": 285.55,
-      "change": 5.63,
-      "percent_change": 2.01,
+      "price": 282.05,
+      "change": -0.44,
+      "percent_change": -0.16,
       "sector": "Frontier AI & Search",
       "analysis_summary": "Gemini Ecosystem: Full-stack AI integration from custom TPU silicon to Google Cloud and search monetization.",
       "sparkline": [
-        282.49,
         290.16,
         289.92,
         289.42,
         292.91,
         290.16,
-        285.55
+        285.55,
+        282.05
       ],
       "pinned": false
     },
     {
       "symbol": "AMZN",
-      "price": 273.99,
-      "change": 14.56,
-      "percent_change": 5.61,
+      "price": 271.84,
+      "change": 7.46,
+      "percent_change": 2.82,
       "sector": "AWS Cloud & Custom Silicon",
       "analysis_summary": "AWS Accelerator: Custom Trainium and Inferentia chips lowering AI inference costs for enterprise cloud workloads.",
       "sparkline": [
-        264.38,
         269.62,
         272.83,
         273.24,
         274.21,
         274.04,
-        273.99
+        273.99,
+        271.84
       ],
       "pinned": false
     },
     {
       "symbol": "META",
-      "price": 722.07,
-      "change": 18.27,
-      "percent_change": 2.6,
+      "price": 705.19,
+      "change": -7.27,
+      "percent_change": -1.02,
       "sector": "Open Source AI",
       "analysis_summary": "Llama AI Standard: Open-source model leadership driving ad targeting efficiency and massive cluster CAPEX buildout.",
       "sparkline": [
-        712.46,
         722.49,
         732.04,
         730.22,
         736.89,
         729.11,
-        722.07
+        722.07,
+        705.19
       ],
       "pinned": false
     },
     {
       "symbol": "TSLA",
-      "price": 384.24,
-      "change": 8.21,
-      "percent_change": 2.18,
+      "price": 387.54,
+      "change": -5.79,
+      "percent_change": -1.47,
       "sector": "Autonomous Systems & Robotics",
       "analysis_summary": "Physical AI: Full Self-Driving (FSD) neural networks and Optimus humanoid robot compute infrastructure.",
       "sparkline": [
-        393.33,
         391.54,
         392.16,
         394.02,
         393.52,
         385.83,
-        384.24
+        384.24,
+        387.54
       ],
       "pinned": false
     },
     {
       "symbol": "POET",
-      "price": 3.68,
-      "change": -0.54,
-      "percent_change": -12.8,
+      "price": 3.6,
+      "change": -0.69,
+      "percent_change": -16.08,
       "sector": "Silicon Photonics",
       "analysis_summary": "Photonics Interconnects: Optical Interposer technology solving copper wire speed and thermal bottlenecks in AI GPU clusters.",
       "sparkline": [
-        4.29,
         4.08,
         3.9,
         3.88,
         3.86,
         3.75,
-        3.68
+        3.68,
+        3.6
       ],
       "pinned": false
     },
     {
       "symbol": "LWLG",
-      "price": 2.95,
-      "change": -0.2,
-      "percent_change": -6.35,
+      "price": 2.86,
+      "change": -0.41,
+      "percent_change": -12.54,
       "sector": "Electro-Optic Polymers",
       "analysis_summary": "Electro-Optic Photonics: Polymer material platform enabling ultra-low power, high-speed optical transceivers for data centers.",
       "sparkline": [
-        3.27,
         3.23,
         3.04,
         3.11,
         3.04,
         2.97,
-        2.95
+        2.95,
+        2.86
       ],
       "pinned": false
     },
     {
       "symbol": "IONQ",
-      "price": 32.05,
-      "change": -1.0,
-      "percent_change": -3.03,
+      "price": 33.92,
+      "change": -2.8,
+      "percent_change": -7.63,
       "sector": "Trapped-Ion Quantum",
       "analysis_summary": "Quantum Hardware: High-fidelity trapped-ion architecture scaling algorithmic qubits for enterprise optimization.",
       "sparkline": [
-        36.72,
         36.23,
         32.7,
         31.21,
         31.02,
         29.57,
-        32.05
+        32.05,
+        33.92
       ],
       "pinned": false
     },
     {
       "symbol": "RGTI",
-      "price": 10.56,
-      "change": -0.69,
-      "percent_change": -6.13,
+      "price": 10.47,
+      "change": -2.74,
+      "percent_change": -20.74,
       "sector": "Superconducting Quantum",
       "analysis_summary": "Modular Quantum: Ankaa-class superconducting quantum processors focused on hybrid quantum-classical computing.",
       "sparkline": [
-        13.21,
         12.78,
         11.39,
         10.66,
         10.78,
         10.23,
-        10.56
+        10.56,
+        10.47
       ],
       "pinned": false
     },
     {
       "symbol": "QUBT",
-      "price": 5.32,
-      "change": -0.31,
-      "percent_change": -5.51,
+      "price": 5.3,
+      "change": -0.88,
+      "percent_change": -14.24,
       "sector": "Photonic Quantum",
       "analysis_summary": "Nanophotonics: Room-temperature quantum optics and cybersecurity encryption applications.",
       "sparkline": [
-        6.18,
         6.07,
         5.72,
         5.51,
         5.54,
         5.25,
-        5.32
+        5.32,
+        5.3
       ],
       "pinned": false
     },
     {
       "symbol": "QBTS",
-      "price": 8.99,
-      "change": -0.33,
-      "percent_change": -3.54,
+      "price": 8.81,
+      "change": -1.61,
+      "percent_change": -15.45,
       "sector": "Quantum Annealing",
       "analysis_summary": "Commercial Quantum: Commercial annealing systems solving complex logistics and optimization problems.",
       "sparkline": [
-        10.42,
         10.49,
         9.38,
         8.97,
         9.18,
         8.72,
-        8.99
+        8.99,
+        8.81
       ],
       "pinned": false
     },
     {
       "symbol": "APLD",
-      "price": 11.69,
-      "change": 0.11,
-      "percent_change": 0.95,
+      "price": 10.94,
+      "change": -1.33,
+      "percent_change": -10.84,
       "sector": "AI Data Center Hosting",
       "analysis_summary": "HPC Infrastructure: Purpose-built high-density data centers tailored for AI GPU cluster hosting.",
       "sparkline": [
-        12.27,
         11.38,
         10.68,
         11.58,
         11.76,
         11.91,
-        11.69
+        11.69,
+        10.94
       ],
       "pinned": false
     },
     {
       "symbol": "CORZ",
-      "price": 11.38,
-      "change": 0.33,
-      "percent_change": 2.99,
+      "price": 10.84,
+      "change": -1.12,
+      "percent_change": -9.36,
       "sector": "Bitcoin Miner to AI Host",
       "analysis_summary": "Conviction Shift: Multi-gigawatt hosting agreement with CoreWeave converting legacy power contracts to AI HPC.",
       "sparkline": [
-        11.96,
         11.32,
         10.92,
         11.37,
         11.51,
         11.72,
-        11.38
+        11.38,
+        10.84
       ],
       "pinned": false
     },
     {
       "symbol": "IREN",
-      "price": 14.12,
-      "change": 0.93,
-      "percent_change": 7.05,
+      "price": 13.04,
+      "change": -1.14,
+      "percent_change": -8.04,
       "sector": "Next-Gen GPU Cloud",
       "analysis_summary": "100% Renewable Compute: Expanding Nvidia H100/H200 GPU cloud services powered by renewable energy.",
       "sparkline": [
-        14.18,
         13.5,
         12.34,
         12.65,
         13.74,
         13.97,
-        14.12
+        14.12,
+        13.04
       ],
       "pinned": false
     },
     {
       "symbol": "CLSK",
-      "price": 5.1,
-      "change": 0.02,
-      "percent_change": 0.39,
+      "price": 4.74,
+      "change": -0.76,
+      "percent_change": -13.82,
       "sector": "Clean Energy Compute",
       "analysis_summary": "Low-Cost Energy: Mining infrastructure efficiency expanding into high-performance compute hosting.",
       "sparkline": [
-        5.5,
         5.11,
         4.78,
         4.97,
         5.29,
         5.34,
-        5.1
+        5.1,
+        4.74
       ],
       "pinned": false
     },
     {
       "symbol": "RIOT",
-      "price": 17.81,
-      "change": 0.29,
-      "percent_change": 1.66,
+      "price": 17.0,
+      "change": -1.39,
+      "percent_change": -7.56,
       "sector": "Digital Infrastructure",
       "analysis_summary": "Power Asset Play: Gigawatt Corsicana facility offering massive power capacity potential for AI compute expansion.",
       "sparkline": [
-        18.39,
         17.55,
         17.24,
         17.81,
         17.63,
         18.15,
-        17.81
+        17.81,
+        17.0
       ],
       "pinned": false
     },
     {
       "symbol": "CIFR",
-      "price": 6.85,
-      "change": -0.59,
-      "percent_change": -7.93,
+      "price": 6.41,
+      "change": -1.43,
+      "percent_change": -18.24,
       "sector": "Power Infrastructure",
       "analysis_summary": "Low-Cost Power PPA: High-efficiency data center sites strategically positioned for HPC conversions.",
       "sparkline": [
-        7.84,
         7.35,
         6.65,
         6.9,
         6.89,
         7.28,
-        6.85
+        6.85,
+        6.41
       ],
       "pinned": false
     },
     {
       "symbol": "BTDR",
-      "price": 3.44,
-      "change": 0.38,
-      "percent_change": 12.42,
+      "price": 3.17,
+      "change": -0.26,
+      "percent_change": -7.58,
       "sector": "ASIC & Data Centers",
       "analysis_summary": "Global Infrastructure: Vertically integrated data center operator scaling cloud hosting operations.",
       "sparkline": [
-        3.43,
         3.12,
         2.91,
         3.09,
         3.45,
         3.61,
-        3.44
+        3.44,
+        3.17
       ],
       "pinned": false
     },
     {
       "symbol": "HUT",
-      "price": 57.48,
-      "change": -2.56,
-      "percent_change": -4.26,
+      "price": 53.35,
+      "change": -10.56,
+      "percent_change": -16.52,
       "sector": "Energy & Data Assets",
       "analysis_summary": "Energy Portfolios: Diversified power generation portfolio powering enterprise computing and AI hosting.",
       "sparkline": [
-        63.91,
         60.82,
         57.06,
         58.65,
         58.9,
         58.62,
-        57.48
+        57.48,
+        53.35
       ],
       "pinned": false
     },
@@ -414,143 +414,143 @@
     },
     {
       "symbol": "VST",
-      "price": 146.81,
-      "change": 11.31,
-      "percent_change": 8.35,
+      "price": 142.48,
+      "change": 2.62,
+      "percent_change": 1.87,
       "sector": "Nuclear Energy & Power Grid",
       "analysis_summary": "Energy Bottleneck Thesis: Nuclear generation capacity under long-term PPA contracts directly powering hyperscaler AI data centers.",
       "sparkline": [
-        139.86,
         148.9,
         148.22,
         147.92,
         148.74,
         147.99,
-        146.81
+        146.81,
+        142.48
       ],
       "pinned": false
     },
     {
       "symbol": "OKLO",
-      "price": 20.23,
-      "change": 0.01,
-      "percent_change": 0.05,
+      "price": 19.45,
+      "change": -2.44,
+      "percent_change": -11.15,
       "sector": "Micro-Nuclear Reactors",
       "analysis_summary": "Clean Energy SMRs: Fast micro-reactors designed to deliver off-grid, 24/7 baseload power for AI data centers.",
       "sparkline": [
-        21.89,
         21.88,
         20.39,
         20.48,
         20.72,
         20.44,
-        20.23
+        20.23,
+        19.45
       ],
       "pinned": false
     },
     {
       "symbol": "BE",
-      "price": 208.51,
-      "change": -3.7,
-      "percent_change": -1.74,
+      "price": 210.36,
+      "change": -2.51,
+      "percent_change": -1.18,
       "sector": "Fuel Cell Power",
       "analysis_summary": "On-Site Generation: Solid oxide fuel cells providing rapid on-site power deployment bypassing utility grid delays.",
       "sparkline": [
-        212.87,
         210.72,
         207.01,
         217.51,
         212.42,
         214.14,
-        208.51
+        208.51,
+        210.36
       ],
       "pinned": false
     },
     {
       "symbol": "CEG",
-      "price": 278.82,
-      "change": 10.79,
-      "percent_change": 4.03,
+      "price": 270.99,
+      "change": -2.68,
+      "percent_change": -0.98,
       "sector": "Nuclear Utility Power",
       "analysis_summary": "Nuclear Giant: Largest US nuclear fleet owner positioned to supply zero-carbon electricity to AI hyperscalers.",
       "sparkline": [
-        273.67,
         280.73,
         279.81,
         281.66,
         280.65,
         275.06,
-        278.82
+        278.82,
+        270.99
       ],
       "pinned": false
     },
     {
       "symbol": "PLTR",
-      "price": 208.53,
-      "change": 13.73,
-      "percent_change": 7.05,
+      "price": 212.92,
+      "change": 8.66,
+      "percent_change": 4.24,
       "sector": "Enterprise AI Platforms",
       "analysis_summary": "AIP Acceleration: Artificial Intelligence Platform driving rapid enterprise conversion and government contract growth.",
       "sparkline": [
-        204.26,
         207.04,
         205.75,
         207.83,
         208.16,
         206.82,
-        208.53
+        208.53,
+        212.92
       ],
       "pinned": false
     },
     {
       "symbol": "SMH",
-      "price": 444.03,
-      "change": -24.25,
-      "percent_change": -5.18,
+      "price": 437.14,
+      "change": -33.47,
+      "percent_change": -7.11,
       "sector": "Semiconductor Index",
       "analysis_summary": "Semicon Index: Primary ETF tracking the core global semiconductor equipment and design leaders.",
       "sparkline": [
-        470.61,
         465.93,
         443.85,
         451.68,
         448.65,
         451.88,
-        444.03
+        444.03,
+        437.14
       ],
       "pinned": false
     },
     {
       "symbol": "BTC-USD",
-      "price": 48571.61,
-      "change": -615.89,
-      "percent_change": -1.25,
+      "price": 51196.59,
+      "change": 1340.46,
+      "percent_change": 2.69,
       "sector": "Digital Reserve Asset",
       "analysis_summary": "Digital Gold: Anchor digital store-of-value asset and compute network layer.",
       "sparkline": [
-        49187.5,
         49856.13,
         49297.64,
         49236.99,
         48965.03,
-        48571.61
+        48033.08,
+        51196.59
       ],
       "pinned": false
     },
     {
       "symbol": "ETH-USD",
-      "price": 1565.4,
-      "change": 5.4,
-      "percent_change": 0.35,
+      "price": 1644.34,
+      "change": 56.52,
+      "percent_change": 3.56,
       "sector": "Smart Contract Platform",
       "analysis_summary": "Decentralized Settlement: Primary smart contract layer for tokenized real-world assets.",
       "sparkline": [
-        1560.0,
         1587.82,
         1578.08,
         1577.55,
         1572.89,
-        1565.4
+        1536.23,
+        1644.34
       ],
       "pinned": false
     }
